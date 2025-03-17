@@ -9,6 +9,14 @@
 
 #include "check_cuda.cuh"
 
+/**
+ * @brief Atomic-based approach for summing all the elements of an integer
+ * array.
+ *
+ * @param arr An integer array of size N.
+ * @param result Sum of all elements in arr.
+ * @param N Size of arr.
+ */
 __global__ void atomicSum(int* arr, int* result, int N) {
     int i = threadIdx.x + blockDim.x * blockIdx.x;
     const int gridStride = gridDim.x * blockDim.x;
@@ -17,6 +25,10 @@ __global__ void atomicSum(int* arr, int* result, int N) {
     }
 }
 
+/**
+ * @brief Non-atomic-based approach to sum all the values in an array. Note that
+ * this code is provided by the lecture staff.
+ */
 __global__ void globalMemoryReduction(int* input, int* output, int size) {
     int idx = blockIdx.x * blockDim.x + threadIdx.x;
 

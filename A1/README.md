@@ -1,0 +1,32 @@
+# GPU Architectures and Computing: Assignment 1
+
+This directory contains the implementations for the assignment 1. Refer also to the [course page](https://tiss.tuwien.ac.at/course/educationDetails.xhtml?dswid=1722&dsrid=77&semester=2025S&courseNr=182731) and [assignment instructions](docs/assignment1.pdf).
+
+
+## Compile
+
+We use [CMake](https://cmake.org/) to build our miniprogram
+
+You can compile this project using the standard cmake routine or using CMake GUI:
+
+```
+mkdir build
+cd build
+cmake ..
+make
+```
+
+This should find and build the dependencies and create a `A1` binary (see the `build` folder).
+
+## Run
+
+The root directory is where this `README.md` file is located.
+
+From within the root directory directory just issue:
+
+```./build/Release/A1.exe 1```
+
+where 
+- 1 refers to the task `1. Atomic Addition`,
+- 2 refers to `2. Race Conditions and Atomics`, and
+- 3 refers to `3. Histogram Computation with Atomics`.
