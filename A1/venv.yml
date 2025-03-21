@@ -1,0 +1,10 @@
+name: gpu_arch_venv
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - numba
+  - cudatoolkit
+  - matplotlib
+  - ipykernel
+  - ipywidgets

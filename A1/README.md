@@ -30,3 +30,23 @@ where
 - 1 refers to the task `1. Atomic Addition`,
 - 2 refers to `2. Race Conditions and Atomics`, and
 - 3 refers to `3. Histogram Computation with Atomics`.
+
+### Visualization of Thread Divergence
+
+As this task expected to be completed using Python. Please refer to [visualize_thread_divergence.ipynb](src/visualize_thread_divergence.ipynb) in the `src` directory.
+
+To run the python code, please refer to [Anaconda Instruction](#anaconda-instructions).
+
+## Anaconda Instructions
+
+We use [Conda](https://docs.conda.io/projects/conda/en/latest/index.html) for the Python part of this assignment (see Assignment 1, `3 Understanding Thread Divergence: Visualization of Thread Divergence`). Conda provides package, dependency, and environment management for any language. 
+
+### Create Environment
+```
+conda env create -f venv.yml
+```
+
+### Activate Environment
+```
+conda activate ./venv
+```
