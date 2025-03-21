@@ -5,7 +5,7 @@ This directory contains the implementations for the assignment 1. Refer also to 
 
 ## Compile
 
-We use [CMake](https://cmake.org/) to build our miniprogram
+We use [CMake](https://cmake.org/) to build our miniprogram.
 
 You can compile this project using the standard cmake routine or using CMake GUI:
 
@@ -31,11 +31,14 @@ where
 - 2 refers to `2. Race Conditions and Atomics`, and
 - 3 refers to `3. Histogram Computation with Atomics`.
 
+
+If you use [vscode](https://code.visualstudio.com/), you can also run by selecting a launcher in the `Run & Debug Tab (Ctrl + Shift + D)` tab. See also [launch.json](.vscode/launch.json). 
+
 ### Visualization of Thread Divergence
 
-As this task expected to be completed using Python. Please refer to [visualize_thread_divergence.ipynb](src/visualize_thread_divergence.ipynb) in the `src` directory.
+This task expected to be completed using Python. Please refer to [visualize_thread_divergence.ipynb](src/visualize_thread_divergence.ipynb) in the `src` directory.
 
-To run the python code, please refer to [Anaconda Instruction](#anaconda-instructions).
+To run the python code, please refer to [Anaconda Instruction](#anaconda-instructions) to create a virtual environment first. After selecting the virtual environment in the [Jupyter Notebook](src/visualize_thread_divergence.ipynb), you can run the code.
 
 ## Anaconda Instructions
 

@@ -22,7 +22,7 @@
         "type": "cppvsdbg",
         "request": "launch",
         "program": "${workspaceFolder}/build/Release/A1.exe",
-        "args": ["2"],
+        "args": ["3"],
         "stopAtEntry": false,
         "cwd": "${fileDirname}",
         "environment": [],
