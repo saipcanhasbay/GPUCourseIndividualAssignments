@@ -13,10 +13,18 @@ You can compile this project using the standard cmake routine or using CMake GUI
 mkdir build
 cd build
 cmake ..
-make
 ```
 
-This should find and build the dependencies and create a `A2` binary (see the `build` folder).
+Then from the root folder
+
+```
+cmake -B build
+cmake --build build
+```
+
+This should find and build the dependencies and create the binaries under `build/src/` (e.g., `build/src/task1/Debug/Task1.exe` or `build/src/task2/Debug/aos.exe`)
+
+Depending on your cuda architecture, you may need to adjust `set(CMAKE_CUDA_ARCHITECTURES native)` in the `CMakeLists.txt` file. For example, we locally used `set(CMAKE_CUDA_ARCHITECTURES native)`, but university server required `set(CMAKE_CUDA_ARCHITECTURES 75)`.
 
 ## Run
 
@@ -26,11 +34,25 @@ The root directory is where this `README.md` file is located.
 
 See also [CMakeLists](CMakeLists.txt) to enable/disable compilation flags.
 
-From within the root directory directory just issue:
+From within the root directory just issue:
 
-```./build/Release/task1.exe```
+```./build/src/task1/Debug/Task1.exe```
 
-If you use [vscode](https://code.visualstudio.com/), you can also run by selecting a launcher (e.g., `Task1ReleaseLaunch`) in the `Run & Debug Tab (Ctrl + Shift + D)` tab. See also [launch.json](.vscode/launch.json). 
+### Task 2
+
+From within the root directory just issue:
+
+```./build/src/task1/Debug/aos.exe```
+
+where `-DUSE_SOA=0`.
+
+Alternatively, run
+
+```./build/src/task1/Debug/soa.exe```
+
+where `-DUSE_SOA=1`.
+
+If you use [vscode](https://code.visualstudio.com/), you can also run by selecting a launcher (e.g., `SOAReleaseLaunch`) in the `Run & Debug Tab (Ctrl + Shift + D)` tab. See also [launch.json](.vscode/launch.json).
 
 ## Anaconda Instructions
 
