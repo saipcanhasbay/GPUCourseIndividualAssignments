@@ -15,3 +15,4 @@ include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include)
 # pull in each executable
 add_subdirectory(src/task1)
 add_subdirectory(src/task2)
+add_subdirectory(src/task3)

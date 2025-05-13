@@ -50,6 +50,29 @@
         "environment": [],
         "console": "externalTerminal"
       }
+      // Task 3
+      {
+        "name": "PageableReleaseLaunch",
+        "type": "cppvsdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/build/src/task3/Release/pageable.exe",
+        "args": [],
+        "stopAtEntry": false,
+        "cwd": "${fileDirname}",
+        "environment": [],
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "PinnedReleaseLaunch",
+        "type": "cppvsdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/build/src/task3/Release/pinned.exe",
+        "args": [],
+        "stopAtEntry": false,
+        "cwd": "${fileDirname}",
+        "environment": [],
+        "console": "integratedTerminal"
+      }
     ]
   }
   
