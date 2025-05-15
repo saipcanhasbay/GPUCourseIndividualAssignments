@@ -72,7 +72,32 @@
         "cwd": "${fileDirname}",
         "environment": [],
         "console": "integratedTerminal"
-      }
+      },
+      // Task 4
+      {
+        "name": "BankConflictReleaseLaunch",
+        "type": "cppvsdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/build/src/task4/Release/bank_conflict_demo.exe",
+        // "args": ["8"],
+        "args": ["1"],
+        "stopAtEntry": false,
+        "cwd": "${fileDirname}",
+        "environment": [],
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "BankConflictDebugLaunch",
+        "type": "cppvsdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/build/src/task4/Debug/bank_conflict_demo.exe",
+        // "args": ["8"],
+        "args": ["1"],
+        "stopAtEntry": false,
+        "cwd": "${fileDirname}",
+        "environment": [],
+        "console": "integratedTerminal"
+      },
     ]
   }
   
